@@ -1,7 +1,9 @@
 
-<center><h1>Olá! 👋 Eu sou Weliton Santos</h1></center>
+<h1 align="center">Olá! 👋 Eu sou Weliton Santos</h1>
 
-![GIF de programação](https://media1.tenor.com/m/ITc1hNBSH_wAAAAd/coding-typing.gif)
+<p align="center">
+  <img src="https://media1.tenor.com/m/ITc1hNBSH_wAAAAd/coding-typing.gif" width="350" alt="GIF de programação">
+</p>
 
 🎓 Estudante de Ciência da Computação.
 
