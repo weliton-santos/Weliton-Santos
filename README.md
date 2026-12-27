@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**weliton-santos/Weliton-Santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<center><h1>Olá! 👋 Eu sou Weliton Santos</h1></center>
 
-Here are some ideas to get you started:
+![Gif do Gatinho](https://media1.tenor.com/m/bCfpwMjfAi0AAAAC/cat-typing.gif)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Estudante de Ciência da Computação.
+
+💻 Apaixonado por tecnologia e desenvolvimento de software.
+
+🚀 Atualmente estudando:
+- JavaScript e TypeScript
+- Python e Java
+- HTML e CSS
+- Git e GitHub
+- Desenvolvimento Backend
+
+🎯 Meu objetivo é evoluir como desenvolvedor,
+construindo projetos práticos e compartilhando
+minha jornada de aprendizado.
