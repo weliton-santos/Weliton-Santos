@@ -2,7 +2,7 @@
 <h1 align="center">Olá! 👋 Eu sou Weliton Santos</h1>
 
 
- ![Gif de Programação] (https://media1.tenor.com/m/ITc1hNBSH_wAAAAd/coding-typing.gif)
+ ![GIF de programação](https://media1.tenor.com/m/ITc1hNBSH_wAAAAd/coding-typing.gif)
 
 
 🎓 Estudante de Ciência da Computação.
